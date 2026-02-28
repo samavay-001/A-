@@ -1,0 +1,18 @@
+2026-02-27 17:30:05,841 - __main__ - INFO - Starting A-share limit-up probability prediction system (AkShare version)...
+2026-02-27 17:30:05,841 - __main__ - INFO - Processing data for 20260227
+2026-02-27 17:30:05,841 - __main__ - INFO - Fetching stock list and daily data...
+2026-02-27 17:30:16,389 - src.core.akshare_data_fetcher - INFO - 股票列表获取成功，共 5485 只股票
+2026-02-27 17:30:16,813 - src.core.akshare_data_fetcher - WARNING - API call failed on attempt 1: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-27 17:30:19,090 - src.core.akshare_data_fetcher - WARNING - API call failed on attempt 2: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-27 17:30:23,428 - src.core.akshare_data_fetcher - WARNING - API call failed on attempt 3: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-27 17:30:23,428 - src.core.akshare_data_fetcher - ERROR - Failed to get daily data for 20260227: API call failed after 3 attempts: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-02-27 17:30:23,442 - __main__ - INFO - Loaded data for 0 stocks
+2026-02-27 17:30:23,444 - __main__ - ERROR - No valid data after merging stock list and daily data
+2026-02-27 17:31:35,615 - __main__ - INFO - Starting A-share limit-up probability prediction system (AkShare version)...
+2026-02-27 17:31:35,615 - __main__ - INFO - Processing data for 20260227
+2026-02-27 17:31:36,391 - src.core.akshare_data_fetcher - INFO - Tushare API connected successfully (120积分权限)
+2026-02-27 17:31:36,391 - __main__ - INFO - Fetching stock list and daily data...
+2026-02-27 17:32:20,582 - src.core.akshare_data_fetcher - INFO - 股票列表获取成功，共 5484 只股票
+2026-02-27 17:32:20,583 - src.core.akshare_data_fetcher - ERROR - Failed to get stock list from AkShare: "None of [Index(['code', 'name'], dtype='str')] are in the [columns]"
+2026-02-27 17:32:21,225 - __main__ - INFO - Loaded data for 0 stocks
+2026-02-27 17:32:21,225 - __main__ - ERROR - No valid data after merging stock list and daily data

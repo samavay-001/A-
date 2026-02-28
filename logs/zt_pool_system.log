@@ -1,0 +1,7 @@
+2026-02-27 19:16:35,196 - __main__ - INFO - Starting A-share limit-up prediction system (ZT Pool Only)...
+2026-02-27 19:16:35,196 - __main__ - INFO - Processing data for 20260227
+2026-02-27 19:16:35,196 - __main__ - INFO - Fetching today's limit-up pool...
+2026-02-27 19:16:35,579 - __main__ - INFO - Successfully retrieved 75 limit-up stocks
+2026-02-27 19:16:35,589 - __main__ - INFO - Top 5 predictions for next trading day:
+2026-02-27 19:16:35,593 - __main__ - INFO - Results saved to output/zt_pool_prediction_20260227.csv
+2026-02-27 19:16:35,593 - __main__ - INFO - Prediction system completed successfully!

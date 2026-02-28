@@ -1,0 +1,7 @@
+2026-02-28 05:56:40,005 - __main__ - INFO - Starting A-share limit-up probability prediction system (Real AkShare Data Version)...
+2026-02-28 05:56:40,005 - __main__ - INFO - Processing real data for 20260227
+2026-02-28 05:56:40,005 - __main__ - INFO - Fetching REAL stock list and daily data from AkShare...
+2026-02-28 05:56:40,016 - __main__ - INFO - Stock list shape: (5485, 6)
+2026-02-28 05:56:40,016 - __main__ - INFO - Daily data shape: (5471, 15)
+2026-02-28 05:56:40,025 - __main__ - INFO - Loaded data for 0 stocks
+2026-02-28 05:56:40,025 - __main__ - ERROR - No valid data after merging stock list and daily data

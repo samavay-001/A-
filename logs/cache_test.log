@@ -1,0 +1,62 @@
+2026-02-28 05:58:55,140 - __main__ - INFO - Starting A-share limit-up prediction system (Cache Test Version)...
+2026-02-28 05:58:55,142 - __main__ - INFO - Created realistic test data with 100 stocks
+2026-02-28 05:58:55,142 - __main__ - INFO - Calculating final scores...
+2026-02-28 05:58:55,155 - __main__ - INFO - Adding probabilities and ranking...
+2026-02-28 05:58:55,156 - __main__ - ERROR - Fatal error in main execution: cannot import name 'add_adaptive_probability' from 'src.core.probability_calibrator' (/root/.openclaw/workspace/a_share_limitup/src/core/probability_calibrator.py)
+2026-02-28 05:59:11,427 - __main__ - INFO - Starting A-share limit-up prediction system (Cache Test Version)...
+2026-02-28 05:59:11,430 - __main__ - INFO - Created realistic test data with 100 stocks
+2026-02-28 05:59:11,430 - __main__ - INFO - Calculating final scores...
+2026-02-28 05:59:11,442 - __main__ - INFO - Adding probabilities and ranking...
+2026-02-28 05:59:11,445 - src.ranker.scorer - INFO - Recall filtering - N0:100 → N1:90 (ST removed) → N2:80 (amount≥1亿) → N3:80 (turnover≥0.5%)
+2026-02-28 05:59:11,446 - src.ranker.scorer - INFO - Final candidate pool size: N4=80
+2026-02-28 05:59:11,446 - __main__ - ERROR - Fatal error in main execution: name 'add_adaptive_probability' is not defined
+2026-02-28 05:59:23,677 - __main__ - INFO - Starting A-share limit-up prediction system (Cache Test Version)...
+2026-02-28 05:59:23,679 - __main__ - INFO - Created realistic test data with 100 stocks
+2026-02-28 05:59:23,679 - __main__ - INFO - Calculating final scores...
+2026-02-28 05:59:23,691 - __main__ - INFO - Adding probabilities and ranking...
+2026-02-28 05:59:23,694 - src.ranker.scorer - INFO - Recall filtering - N0:100 → N1:90 (ST removed) → N2:80 (amount≥1亿) → N3:80 (turnover≥0.5%)
+2026-02-28 05:59:23,695 - src.ranker.scorer - INFO - Final candidate pool size: N4=80
+2026-02-28 05:59:23,695 - __main__ - ERROR - Fatal error in main execution: name 'add_probability_and_rank_internal' is not defined
+2026-02-28 06:00:43,929 - __main__ - INFO - Starting A-share limit-up prediction system (Cache Test Version)...
+2026-02-28 06:00:43,931 - __main__ - INFO - Created realistic test data with 100 stocks
+2026-02-28 06:00:43,932 - __main__ - INFO - Calculating final scores...
+2026-02-28 06:00:43,945 - __main__ - INFO - Adding probabilities and ranking...
+2026-02-28 06:00:43,948 - src.ranker.scorer - INFO - Recall filtering - N0:100 → N1:90 (ST removed) → N2:80 (amount≥1亿) → N3:80 (turnover≥0.5%)
+2026-02-28 06:00:43,949 - src.ranker.scorer - INFO - Final candidate pool size: N4=80
+2026-02-28 06:00:43,949 - src.core.probability_calibrator - INFO - Candidate pool stats - min: 28.08, median: 72.56, max: 85.48
+2026-02-28 06:00:43,949 - src.core.probability_calibrator - INFO - Adaptive mapping params - offset: 72.56, scale: 11.96
+2026-02-28 06:00:43,950 - src.core.probability_calibrator - INFO - Pseudo-prob stats - min: 0.0500, max: 0.7465, mean: 0.4266
+2026-02-28 06:00:43,952 - src.ranker.scorer - INFO - Top1-Top5 score diff: -3.03, adaptive epsilon: 2.00, score_MAD: 11.96
+2026-02-28 06:00:43,952 - src.ranker.scorer - WARNING - Score collapse detected (diff=-3.03 < epsilon=2.00), applying percentile calibration
+2026-02-28 06:00:43,955 - src.core.probability_calibrator - INFO - Applied percentile calibration due to collapse detection
+2026-02-28 06:00:43,960 - __main__ - ERROR - Fatal error in main execution: 'Series' object has no attribute 'mad'
+2026-02-28 06:01:03,737 - __main__ - INFO - Starting A-share limit-up prediction system (Cache Test Version)...
+2026-02-28 06:01:03,739 - __main__ - INFO - Created realistic test data with 100 stocks
+2026-02-28 06:01:03,739 - __main__ - INFO - Calculating final scores...
+2026-02-28 06:01:03,752 - __main__ - INFO - Adding probabilities and ranking...
+2026-02-28 06:01:03,755 - src.ranker.scorer - INFO - Recall filtering - N0:100 → N1:90 (ST removed) → N2:80 (amount≥1亿) → N3:80 (turnover≥0.5%)
+2026-02-28 06:01:03,756 - src.ranker.scorer - INFO - Final candidate pool size: N4=80
+2026-02-28 06:01:03,757 - src.core.probability_calibrator - INFO - Candidate pool stats - min: 28.08, median: 72.56, max: 85.48
+2026-02-28 06:01:03,757 - src.core.probability_calibrator - INFO - Adaptive mapping params - offset: 72.56, scale: 11.96
+2026-02-28 06:01:03,757 - src.core.probability_calibrator - INFO - Pseudo-prob stats - min: 0.0500, max: 0.7465, mean: 0.4266
+2026-02-28 06:01:03,759 - src.ranker.scorer - INFO - Top1-Top5 score diff: -3.03, adaptive epsilon: 2.00, score_MAD: 11.96
+2026-02-28 06:01:03,759 - src.ranker.scorer - WARNING - Score collapse detected (diff=-3.03 < epsilon=2.00), applying percentile calibration
+2026-02-28 06:01:03,762 - src.core.probability_calibrator - INFO - Applied percentile calibration due to collapse detection
+2026-02-28 06:01:03,769 - __main__ - INFO - Top 5 predictions for next trading day:
+2026-02-28 06:01:03,770 - src.report.report_generator - ERROR - Error writing heartbeat: Object of type bool is not JSON serializable
+2026-02-28 06:01:03,770 - __main__ - INFO - Prediction system completed successfully!
+2026-02-28 08:03:05,500 - __main__ - INFO - Starting A-share limit-up prediction system (Cache Test Version)...
+2026-02-28 08:03:05,502 - __main__ - INFO - Created realistic test data with 100 stocks
+2026-02-28 08:03:05,503 - __main__ - INFO - Calculating final scores...
+2026-02-28 08:03:05,516 - __main__ - INFO - Adding probabilities and ranking...
+2026-02-28 08:03:05,520 - src.ranker.scorer - INFO - Recall filtering - N0:100 → N1:90 (ST removed) → N2:80 (amount≥1亿) → N3:80 (turnover≥0.5%)
+2026-02-28 08:03:05,520 - src.ranker.scorer - INFO - Final candidate pool size: N4=80
+2026-02-28 08:03:05,521 - src.core.probability_calibrator - INFO - Candidate pool stats - min: 28.08, median: 72.56, max: 85.48
+2026-02-28 08:03:05,521 - src.core.probability_calibrator - INFO - Adaptive mapping params - offset: 72.56, scale: 11.96
+2026-02-28 08:03:05,522 - src.core.probability_calibrator - INFO - Pseudo-prob stats - min: 0.0500, max: 0.7465, mean: 0.4266
+2026-02-28 08:03:05,524 - src.ranker.scorer - INFO - Top1-Top5 score diff: -3.03, adaptive epsilon: 2.00, score_MAD: 11.96
+2026-02-28 08:03:05,525 - src.ranker.scorer - WARNING - Score collapse detected (diff=-3.03 < epsilon=2.00), applying percentile calibration
+2026-02-28 08:03:05,527 - src.core.probability_calibrator - INFO - Applied percentile calibration due to collapse detection
+2026-02-28 08:03:05,533 - __main__ - INFO - Top 5 predictions for next trading day:
+2026-02-28 08:03:05,535 - src.report.report_generator - ERROR - Error writing heartbeat: Object of type bool is not JSON serializable
+2026-02-28 08:03:05,535 - __main__ - INFO - Prediction system completed successfully!
